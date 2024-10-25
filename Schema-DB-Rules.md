@@ -1,14 +1,14 @@
-1. ## Table Prefix
+# Table Prefix
 The prefix of the tables establish the typology:
 * det = Details Tables some as Products, Clients ...etc
 * conf = Configurations Tables
 * 
 
-2. ## Table Suffix
+# Table Suffix
 The suffix "line" of the tables establish the link (Header/Rows) with another table:
 Example: invoce and invoice_line, order and order_line
 
-3. ## Terminology
+# Terminology
 * The tables and the columns must be written in english
 * The tables and the columns must be written with underscore character between 2 or more words
 * The tables must not be written in plural
