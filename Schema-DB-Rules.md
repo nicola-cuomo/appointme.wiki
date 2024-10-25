@@ -1,6 +1,3 @@
-# Schema DB Rules
-
-
 1. ## Table Prefix
 The prefix of the tables establish the typology:
 * det = Details Tables some as Products, Clients ...etc
