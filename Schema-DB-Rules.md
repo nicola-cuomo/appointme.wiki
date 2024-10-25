@@ -3,6 +3,8 @@ The prefix of the tables establish the typology:
 * det = Details Tables some as Products, Clients ...etc
 * conf = Configurations Tables
 * inv = Invariable Tables - some as DropdownListValue, Continent ...etc
+* 
+...
 
 # Table Suffix
 The suffix "line" of the tables establish the link (Header/Rows) with another table:
